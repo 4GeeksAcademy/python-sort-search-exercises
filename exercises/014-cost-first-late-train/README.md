@@ -10,7 +10,7 @@ The **cost** of a function tells you how its work grows when the list grows. `n`
 | `"O(n log n)"` | is a bit more than 10 times bigger |
 | `"O(n²)"` | is about 100 times bigger |
 
-We always think about the **worst case**. Here, it is an hour after the last train.
+We always think about the **worst case**. Here, it is a time later than the last train.
 
 ## 📝 Instructions:
 

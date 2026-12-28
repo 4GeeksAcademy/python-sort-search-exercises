@@ -20,7 +20,7 @@ Ordena registros por una o dos reglas, busca en una lista paso a paso y averigua
 | `005-006` | Búsqueda lineal, contando las comparaciones |
 | `007-008` | Búsqueda binaria, a mano y con `bisect` |
 | `009-010` | Sustituir un bucle dentro de otro por un diccionario o un set |
-| `011-015` | Decidir el coste de una función, de `O(1)` a `O(n²)` |
+| `011-015` | Decidir el costo de una función, de `O(1)` a `O(n²)` |
 
 - **Dificultad:** principiante
 - **Duración:** unas 4 horas y media

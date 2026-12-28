@@ -18,7 +18,7 @@ Después de preguntar, tienes que comprobar si el número está de verdad.
 
 1. Completa `find_number(numbers, target)`. Recibe una lista ordenada y retorna la posición de `target`, o `-1` si no está.
 
-2. Usa `bisect_left`. Con 1,000 números, tu función no puede mirarlos todos.
+2. Usa `bisect_left`. Con 1000 números, tu función no puede mirarlos todos.
 
 ## 📎 Ejemplo:
 

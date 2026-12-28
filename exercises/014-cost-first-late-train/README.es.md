@@ -1,6 +1,6 @@
 # `014` ¿Cuánto cuesta? El primer tren tardío
 
-El **coste** de una función te dice cómo crece su trabajo cuando crece la lista. `n` es el número de elementos de la lista:
+El **costo** de una función te dice cómo crece su trabajo cuando crece la lista. `n` es el número de elementos de la lista:
 
 | Coste | Con 10 veces más elementos, el trabajo... |
 | ----- | ----------------------------------------- |
@@ -10,15 +10,15 @@ El **coste** de una función te dice cómo crece su trabajo cuando crece la list
 | `"O(n log n)"` | es algo más de 10 veces mayor |
 | `"O(n²)"` | es unas 100 veces mayor |
 
-Siempre pensamos en el **peor caso**. Aquí es una hora posterior al último tren.
+Siempre pensamos en el **peor caso**. Aquí es una hora posterior a la del último tren.
 
 ## 📝 Instrucciones:
 
 1. Lee `first_train_after` en `app.py`. No tienes que cambiarla.
 
-2. Haz clic en **Run**. El programa cuenta las comparaciones con 10, 100 y 1,000 trenes.
+2. Haz clic en **Run**. El programa cuenta las comparaciones con 10, 100 y 1000 trenes.
 
-3. Escribe su coste en la variable `cost`, con uno de los cinco textos de la tabla.
+3. Escribe su costo en la variable `cost`, con uno de los cinco textos de la tabla.
 
 ## 💡 Pistas:
 
