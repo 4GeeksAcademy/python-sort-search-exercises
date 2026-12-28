@@ -1,6 +1,6 @@
 # `011` ¿Cuánto cuesta? Rango de precios
 
-El **coste** de una función te dice cómo crece su trabajo cuando crece la lista. `n` es el número de elementos de la lista:
+El **costo** de una función te dice cómo crece su trabajo cuando crece la lista. `n` es el número de elementos de la lista:
 
 | Coste | Con 10 veces más elementos, el trabajo... |
 | ----- | ----------------------------------------- |
@@ -16,9 +16,9 @@ Siempre pensamos en el **peor caso**. Aquí todos los casos son iguales, porque 
 
 1. Lee `price_range` en `app.py`. No tienes que cambiarla.
 
-2. Haz clic en **Run**. El programa cuenta las comparaciones con 10, 100 y 1,000 precios.
+2. Haz clic en **Run**. El programa cuenta las comparaciones con 10, 100 y 1000 precios.
 
-3. Escribe su coste en la variable `cost`, con uno de los cinco textos de la tabla.
+3. Escribe su costo en la variable `cost`, con uno de los cinco textos de la tabla.
 
 ## 💡 Pistas:
 

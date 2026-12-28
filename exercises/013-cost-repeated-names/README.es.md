@@ -1,6 +1,6 @@
 # `013` ¿Cuánto cuesta? Nombres repetidos
 
-El **coste** de una función te dice cómo crece su trabajo cuando crece la lista. `n` es el número de elementos de la lista:
+El **costo** de una función te dice cómo crece su trabajo cuando crece la lista. `n` es el número de elementos de la lista:
 
 | Coste | Con 10 veces más elementos, el trabajo... |
 | ----- | ----------------------------------------- |
@@ -18,7 +18,7 @@ Siempre pensamos en el **peor caso**. Aquí es una lista sin nombres repetidos, 
 
 2. Haz clic en **Run**. El programa cuenta las comparaciones con 10, 100 y 1000 nombres.
 
-3. Escribe su coste en la variable `cost`, con uno de los cinco textos de la tabla.
+3. Escribe su costo en la variable `cost`, con uno de los cinco textos de la tabla.
 
 ## 💡 Pistas:
 
