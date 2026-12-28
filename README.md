@@ -67,8 +67,7 @@ Click **Run** to execute your `app.py` and **Test** to grade it.
 
 ## Keep practicing
 
-- [Python Nested Collections](https://github.com/4GeeksAcademy/python-nested-collections-exercises/blob/main/README.md): to review lists, sets and dictionaries.
-- [Master Python: Strings and Collections](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md): more exercises.
+- [Master Python: Collections and Nested Data](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md): to review lists, sets and dictionaries.
 
 ## Contributors
 
