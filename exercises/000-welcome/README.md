@@ -23,6 +23,6 @@ In this LearnPack you will sort, search and count how much work each solution do
 
 > **Exercises `009` and `010`:** the starter program already prints the right result. The tests also count how many operations your code does.
 
-Write the code yourself, without AI. You only need what you have already learned: functions, lists, sets, dictionaries and `lambda`.
+Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. You only need what you have already learned: functions, lists, sets, dictionaries and `lambda`.
 
 Click **Next →** in the top right corner when you are ready.

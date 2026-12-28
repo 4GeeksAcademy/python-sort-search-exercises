@@ -23,6 +23,6 @@ En este LearnPack vas a ordenar, buscar y contar cuánto trabajo hace cada soluc
 
 > **Ejercicios `009` y `010`:** el programa inicial ya imprime el resultado correcto. Los tests también cuentan cuántas operaciones hace tu código.
 
-Escribe tú el código, sin IA. Solo necesitas lo que ya aprendiste: funciones, listas, sets, diccionarios y `lambda`.
+Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Solo necesitas lo que ya aprendiste: funciones, listas, sets, diccionarios y `lambda`.
 
 Haz clic en **Next →** en la esquina superior derecha cuando quieras empezar.
